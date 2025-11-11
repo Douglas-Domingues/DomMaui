@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="DomFinance.App/DomFinance.App.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
+  <Project Path="DomMaui.Core/DomMaui.Core.csproj" />
+</Solution>
